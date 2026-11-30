@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "generated_at_utc": "2026-11-23T22:02:59.990512+00:00",
+  "generated_at_utc": "2026-11-30T23:23:41.905428+00:00",
   "method": "Spatial linear referencing against official UDOT Routes geometry; 5-mile analytical bins.",
   "spatial_match": {
     "eligible_crashes": 265720,
