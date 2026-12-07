@@ -1,16 +1,16 @@
 {
   "status": "success",
-  "generated_at_utc": "2026-11-30T23:23:50.786556+00:00",
+  "generated_at_utc": "2026-12-07T23:49:41.998204+00:00",
   "year": 2026,
   "mode": "incremental_reconcile",
   "incremental_enabled": true,
   "reconciliation_days": 60,
   "full_reconciliation_days": 30,
-  "network_rows_fetched": 10096,
-  "rolling_rows_fetched": 10096,
+  "network_rows_fetched": 10164,
+  "rolling_rows_fetched": 10164,
   "new_objectid_rows_fetched": 0,
-  "cached_rows_after_refresh": 52618,
-  "source_revision": 1796042823264,
-  "source_feature_count": 52657,
+  "cached_rows_after_refresh": 53898,
+  "source_revision": 1796647501218,
+  "source_feature_count": 53930,
   "fallback_reason": null
 }
