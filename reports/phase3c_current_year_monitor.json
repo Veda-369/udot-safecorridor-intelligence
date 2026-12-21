@@ -1,9 +1,9 @@
 {
   "status": "success",
-  "generated_at_utc": "2026-12-15T07:38:50.403186+00:00",
+  "generated_at_utc": "2026-12-21T19:49:28.851432+00:00",
   "current_year": 2026,
-  "data_as_of_date": "2026-12-14",
-  "data_through_date": "2026-12-14",
+  "data_as_of_date": "2026-12-21",
+  "data_through_date": "2026-12-21",
   "comparison_years": [
     2021,
     2022,
@@ -19,39 +19,39 @@
   },
   "summary": {
     "year": 2026,
-    "crashes": 55225,
-    "severe_crashes": 1752,
-    "fatal_crashes": 226
+    "crashes": 56744,
+    "severe_crashes": 1776,
+    "fatal_crashes": 230
   },
   "incremental_refresh": {
     "status": "success",
-    "generated_at_utc": "2026-12-15T07:38:48.425883+00:00",
+    "generated_at_utc": "2026-12-21T19:49:26.408383+00:00",
     "year": 2026,
     "mode": "incremental_reconcile",
     "incremental_enabled": true,
     "reconciliation_days": 60,
     "full_reconciliation_days": 30,
-    "network_rows_fetched": 10183,
-    "rolling_rows_fetched": 10183,
+    "network_rows_fetched": 10600,
+    "rolling_rows_fetched": 10600,
     "new_objectid_rows_fetched": 0,
-    "cached_rows_after_refresh": 55225,
-    "source_revision": 1797252223195,
-    "source_feature_count": 55248,
+    "cached_rows_after_refresh": 56744,
+    "source_revision": 1797857010779,
+    "source_feature_count": 56773,
     "fallback_reason": null
   },
   "quality": {
-    "source_records": 55225,
-    "normalized_records": 55225,
-    "dated_monitor_year_records": 55225,
+    "source_records": 56744,
+    "normalized_records": 56744,
+    "dated_monitor_year_records": 56744,
     "missing_crash_id_records": 0,
     "invalid_or_missing_crash_datetime_records": 0,
     "crash_dates_outside_monitor_year_records": 0,
     "duplicate_non_null_ids_after_normalization": 0
   },
   "historical_same_period_average": {
-    "crashes": 52454.2,
-    "severe_crashes": 1544.0,
-    "fatal_crashes": 238.4
+    "crashes": 53527.2,
+    "severe_crashes": 1564.6,
+    "fatal_crashes": 242.4
   },
   "notes": [
     "Current-year data are preliminary year-to-date observations.",
